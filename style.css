@@ -1,0 +1,135 @@
+/* ==========================================================================
+   1. CONFIGURAÇÕES GERAIS AND RESET
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121214; /* Tom grafite escuro moderno */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ==========================================================================
+   2. CABEÇALHO (HEADER)
+   ========================================================================== */
+header {
+    background: linear-gradient(135deg, #1db954, #126e30); /* Degradê verde desportivo */
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 4px solid #1ed760;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* ==========================================================================
+   3. SEÇÃO SOBRE MIM
+   ========================================================================== */
+.sobre {
+    margin: 40px 0;
+    background-color: #202024;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #1db954; /* Linha de destaque verde */
+}
+
+.sobre h2 {
+    color: #1db954;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+/* Badges / Etiquetas de Informação */
+.info-rapida {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.badge {
+    background-color: #29292e;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid #323238;
+    font-weight: bold;
+    color: #1ed760;
+}
+
+/* ==========================================================================
+   4. SEÇÃO ESPORTES & CARDS
+   ========================================================================== */
+.esportes {
+    margin: 40px 0;
+}
+
+.esportes h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+/* Organização dos Cards em Grid */
+.grid-esportes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #202024;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #29292e;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito ao passar o rato (Hover) */
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #1db954;
+    box-shadow: 0 10px 20px rgba(29, 185, 84, 0.1);
+}
+
+.card h3 {
+    color: #1db954;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+
+/* ==========================================================================
+   5. RODAPÉ (FOOTER)
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #7c7c8a;
+    border-top: 1px solid #29292e;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}

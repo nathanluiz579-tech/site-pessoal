@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nathan | Meu Mundo Esportivo</title>
+    <style>
+        /* --- ESTILOS GERAIS --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121214;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- CABEÇALHO --- */
+        header {
+            background: linear-gradient(135deg, #1db954, #126e30);
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: 4px solid #1ed760;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        /* --- SEÇÃO SOBRE MIM --- */
+        .sobre {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin: 40px 0;
+            background-color: #202024;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid #1db954;
+        }
+
+        .sobre h2 {
+            color: #1db954;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .info-rapida {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .badge {
+            background-color: #29292e;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid #323238;
+            font-weight: bold;
+        }
+
+        /* --- SEÇÃO ESPORTES --- */
+        .esportes {
+            margin: 40px 0;
+        }
+
+        .esportes h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            color: #ffffff;
+        }
+
+        .grid-esportes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #202024;
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            border: 1px solid #29292e;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #1db954;
+        }
+
+        .card h3 {
+            color: #1db954;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* --- RODAPÉ --- */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #7c7c8a;
+            border-top: 1px solid #29292e;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade para telas maiores */
+        @media (min-width: 768px) {
+            .sobre {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABEÇALHO DO SITE -->
+    <header>
+        <div class="container">
+            <h1>Nathan</h1>
+            <p>Atleta, fã de futebol e apaixonado por esportes</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- SEÇÃO SOBRE MIM -->
+        <section class="sobre">
+            <div>
+                <h2>Prazer, Nathan!</h2>
+                <p>Tenho 16 anos e sou movido pelo esporte. Minha história começou no último dia do ano, 31 de dezembro de 2009. Para mim, o esporte não é só um passatempo, é estilo de vida, saúde e onde eu me sinto mais focado e feliz.</p>
+                
+                <div class="info-rapida">
+                    <span class="badge">🎂 16 Anos</span>
+                    <span class="badge">📅 31/12/2009</span>
+                    <span class="badge">⚽ Futebol Lover</span>
+                    <span class="badge">💪 Estilo de Vida Ativo</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO O QUE EU CURTO -->
+        <section class="esportes">
+            <h2>O que eu curto praticar</h2>
+            
+            <div class="grid-esportes">
+                <!-- Card Futebol -->
+                <div class="card">
+                    <h3>⚽ Futebol</h3>
+                    <p>Minha grande paixão. Seja uma pelada com os amigos no final de semana ou assistir aos grandes campeonatos, o futebol está sempre presente na minha rotina. Não tem sensação melhor do que a bola na rede!</p>
+                </div>
+
+                <!-- Card Outros Esportes -->
+                <div class="card">
+                    <h3>🏃‍♂️ Prática de Esportes</h3>
+                    <p>Além do futebol, gosto de me manter em movimento. Seja correndo, treinando ou praticando outras modalidades, prezo muito pela evolução física, disciplina e a energia que só o esporte consegue me dar.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 - Desenvolvido por Nathan. Todos os direitos reservados aos apaixonados por esporte.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
